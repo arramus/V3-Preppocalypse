@@ -1767,50 +1767,54 @@
 	<!-- Prepper Communications Tower Utility Workers for GS -->
 	
 	<entitygroup name="PrepperCommTowerEntitiesGroupGS01">
-		<e n="zombieUtilityWorker" />
-		<e n="zombieUtilityWorker" />		
-		<e n="zombieUtilityWorkerRadiated" />
+		<e n="zombieUtilityWorker" p="0.75" />
+		<e n="zombieUtilityWorker" p="0.75" />		
+		<e n="zombieUtilityWorkerRadiated" p="0.75" />
 		<e n="zombieNailgunUtilityWorkerPREPPER" />		
 		<e n="zombieToolsUtilityWorkerPREPPER" p="1.75" />
 	</entitygroup>
 	
 	<entitygroup name="PrepperCommTowerEntitiesGroupGS50">
-		<e n="zombieUtilityWorker" />
-		<e n="zombieUtilityWorker" />		
-		<e n="zombieUtilityWorkerRadiated" />
+		<e n="zombieUtilityWorker" p="0.5" />
+		<e n="zombieUtilityWorker" p="0.5" />		
+		<e n="zombieUtilityWorkerRadiated" p="0.5" />
 		<e n="zombieNailgunUtilityWorkerPREPPER" />		
 		<e n="zombieToolsUtilityWorkerPREPPER" p="1.75" />
 	</entitygroup>
 	
 	<entitygroup name="PrepperCommTowerEntitiesGroupGS100">
-		<e n="zombieUtilityWorker" />
-		<e n="zombieUtilityWorker" />		
-		<e n="zombieUtilityWorkerRadiated" />
-		<e n="zombieNailgunUtilityWorkerPREPPER" />		
+		<e n="zombieUtilityWorker" p="0.25" />
+		<e n="zombieUtilityWorker" p="0.25" />		
+		<e n="zombieUtilityWorkerRadiated" p="0.25" />
+		<e n="zombieNailgunUtilityWorkerPREPPER" />
+		<e n="zombieToolsUtilityWorkerRadiatedPREPPER" p="1.25" />	
 		<e n="zombieToolsUtilityWorkerPREPPER" p="1.75" />
 	</entitygroup>
 	
 	<entitygroup name="PrepperCommTowerEntitiesGroupGS200">
-		<e n="zombieUtilityWorker" />
-		<e n="zombieUtilityWorker" />		
-		<e n="zombieUtilityWorkerRadiated" />
-		<e n="zombieNailgunUtilityWorkerPREPPER" />		
+		<e n="zombieUtilityWorker" p="0.25" />
+		<e n="zombieUtilityWorker" p="0.25" />		
+		<e n="zombieUtilityWorkerRadiated" p="0.25" />
+		<e n="zombieNailgunUtilityWorkerPREPPER" />
+		<e n="zombieToolsUtilityWorkerRadiatedPREPPER" p="1.25" />	
 		<e n="zombieToolsUtilityWorkerPREPPER" p="1.75" />
 	</entitygroup>
 	
 	<entitygroup name="PrepperCommTowerEntitiesGroupGS400">
-		<e n="zombieUtilityWorker" />
-		<e n="zombieUtilityWorker" />		
-		<e n="zombieUtilityWorkerRadiated" />
-		<e n="zombieNailgunUtilityWorkerPREPPER" />		
+		<e n="zombieUtilityWorker" p="0.25" />
+		<e n="zombieUtilityWorker" p="0.25" />		
+		<e n="zombieUtilityWorkerRadiated" p="0.25" />
+		<e n="zombieNailgunUtilityWorkerPREPPER" />
+		<e n="zombieToolsUtilityWorkerRadiatedPREPPER" p="1.5" />	
 		<e n="zombieToolsUtilityWorkerPREPPER" p="1.75" />
 	</entitygroup>
 	
 	<entitygroup name="PrepperCommTowerEntitiesGroupGS800">
-		<e n="zombieUtilityWorker" />
-		<e n="zombieUtilityWorker" />		
-		<e n="zombieUtilityWorkerRadiated" />
-		<e n="zombieNailgunUtilityWorkerPREPPER" />		
+		<e n="zombieUtilityWorker" p="0.25" />
+		<e n="zombieUtilityWorker" p="0.25" />		
+		<e n="zombieUtilityWorkerRadiated" p="0.25" />
+		<e n="zombieNailgunUtilityWorkerPREPPER" />
+		<e n="zombieToolsUtilityWorkerRadiatedPREPPER" p="1.75" />		
 		<e n="zombieToolsUtilityWorkerPREPPER" p="1.75" />
 	</entitygroup>
 	

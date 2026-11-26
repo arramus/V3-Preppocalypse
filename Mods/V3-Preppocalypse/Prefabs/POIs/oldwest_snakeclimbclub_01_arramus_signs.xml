@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<signs version="2">
+  <sign guid="b8179d1b-fea4-4b49-a6d4-6905c5f2fe71" name="New Sign" modified="2026-11-23 02:57:26Z" next_poly_id="2" next_text_id="2" next_noise_id="1" next_group_id="0">
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0" rot="0" scale="0.2443519, 0.2443519" color="#CBC3C3FF" mode="ColorOnly" font="Stardos Stencil" text="Snake Climb Club" direction="0" spacing="1" softness="0" dilate="0.2" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0" rot="0" scale="0.2443519, 0.2443519" color="#876E6EFF" mode="ColorOnly" font="Stardos Stencil" text="Snake Climb Club" direction="0" spacing="1" softness="0" dilate="0" />
+    <layer name="Noise 01" type="NoiseSignLayer" pos="0, 0" rot="0" scale="0.132038, 0.132038" color="#B05151FF" mode="ColorOnly" seed="0" detail="4" softness="0" dilate="0" fade="1" />
+    <layer name="Poly 02" type="PolygonSignLayer" pos="0.6940586, -0.006975469" rot="10" scale="0.3877067, 0.03305491" color="#FFFFFFFF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal">
+      <warp type="BulgeWarp" offset="0, 0" amount="2" />
+    </layer>
+    <layer name="Text 02" type="TextSignLayer" pos="0.6975464, 0" rot="10" scale="0.2321343, 0.2321343" color="#821919FF" mode="ColorOnly" font="Sedwick Ave Display" text="Cult" direction="0" spacing="1" softness="0" dilate="0" />
+  </sign>
+</signs>
