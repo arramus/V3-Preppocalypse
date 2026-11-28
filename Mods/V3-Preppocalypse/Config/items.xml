@@ -4642,8 +4642,8 @@
 	</stats>
 	
 	<effect_group name="gun22HandgunT0Pistol">
-		<passive_effect name="MaxRange" operation="base_set" value="25" tags="perkGunslinger,9mmGun"/> <!-- Default 50 -->
-		<passive_effect name="DamageFalloffRange" operation="base_set" value="9" tags="perkGunslinger,9mmGun"/> <!-- Default 17 -->
+		<passive_effect name="MaxRange" operation="base_set" value="40" tags="perkGunslinger,9mmGun"/> <!-- Default 50 -->
+		<passive_effect name="DamageFalloffRange" operation="base_set" value="12" tags="perkGunslinger,9mmGun"/> <!-- Default 17 -->
 		<passive_effect name="DamageFalloffRange" operation="perc_add" value="-.2,.2" tier="1,6" tags="perkGunslinger,9mmGun"/> <!-- random effective rng -->
 		<passive_effect name="RoundsPerMinute" operation="base_set" value="360" tags="perkGunslinger"/> <!-- Default 180 -->
 		<passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkGunslinger"/> <!-- Default 1 -->
