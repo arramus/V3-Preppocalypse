@@ -53,9 +53,9 @@
 		<property name="waterDrag_y_velScale_velMaxScale" value="1.5, .9, 1"/>
 		<property name="waterLift_y_depth_force" value="1, .5, .1"/>
 
-		<property name="hornSound" value="preppo_gyrocopter_horn"/>
-		
+		<property name="hornSound" value="preppo_gyrocopter_horn"/>		
 		<property name="recipeName" value="vehicleGyrocopterPlaceable" />
+		<property name="honkEvent" value="honk_trader_doors" />	
 		
 		<property class="chassis">
 			<property name="class" value="Chassis"/>
@@ -68,7 +68,7 @@
 			<property name="particleDamaged" value="Particles/p_damaged"/>
 			<property name="particleBroken" value="Particles/p_broken"/>
 			<property name="fuelKmPerL" value="0.05"/> <!-- MD 500 settings -->
-			<property name="foodDrain" value=".003,.003"/><!-- driving/turbo, gyro --> <!-- MD 500 settings -->
+			<property name="foodDrain" value=".002,.003"/><!-- driving/turbo, gyro --> <!-- MD 500 settings -->
 			<property name="gear1" value="
 								500,2500, -1400,800,0, 1500,9999,9999,
 								,
@@ -79,7 +79,6 @@
 			<property name="sound_start" value="Vehicles/Gyrocopter/gyrocopter_start"/>
 			<property name="sound_shut_off" value="Vehicles/Gyrocopter/gyrocopter_shutoff"/>
 			<property name="sound_no_fuel_shut_off" value="Vehicles/Gyrocopter/gyrocopter_sputter"/>
-
 			<property name="mod" value="speed"/>
 			<property name="modT" value="M/TailMod"/>
 			<property name="modRBT" value="TailMod"/>
@@ -209,13 +208,10 @@
 
 		<property class="headlight">
 			<property name="class" value="Headlight"/>
-
 			<property name="bright" value=".75"/>
-
 			<property name="transform" value="M/HeadLights/Lights"/>
 			<property name="matT" value="M/HeadLights"/>
 			<property name="matEmissive" value="808080"/>
-
 			<property name="mod" value="light"/>
 			<property name="modT" value="M/LightMod"/>
 			<property name="modOnT" value="M/LightMod/Lights"/>
@@ -252,7 +248,7 @@
 		<property name="cameraTurnRate" value=".2, .35"/>
 		<property name="upAngleMax" value="70"/>
 		<property name="upForce" value="1"/>
-		<property name="hopForce" value="6.5, .025"/>
+		<property name="hopForce" value="7.0, .025"/>
 		<property name="steerAngleMax" value="32"/>
 		<property name="steerRate" value="130"/>
 		<property name="steerCenteringRate" value="90"/>
@@ -261,17 +257,15 @@
 		<property name="tiltDampening" value=".22"/>
 		<property name="tiltDampenThreshold" value="8"/>
 		<property name="tiltUpForce" value="0"/>
-
 		<property name="motorTorque_turbo" value="3500, 1500, 4500, 2000"/>
 		<property name="velocityMax_turbo" value="14, 7, 19, 8"/>
 		<property name="brakeTorque" value="6000"/>
 		<property name="unstickForce" value="1"/>
 		<property name="waterDrag_y_velScale_velMaxScale" value="1.0, 0.5, .3"/>
 		<property name="wheelPtlScale" value="1"/>
-
-		<property name="hornSound" value="preppo_preppocar_horn"/>
-		
+		<property name="hornSound" value="preppo_preppocar_horn"/>		
 		<property name="recipeName" value="vehiclePreppocalypticCarPlaceable" />
+		<property name="honkEvent" value="honk_trader_doors" />
 
 		<property class="chassis">
 			<property name="class" value="Chassis"/>
@@ -392,16 +386,13 @@
 			<property name="class" value="Headlight"/>
 			<property name="transform" value="Origin/headlight"/>
 			<property name="bright" value=".75"/>
-
 			<!--property name="transform" value="M/HeadLights/Lights"/>
 			<property name="matT" value="M/HeadLights"/>
 			<property name="matEmissive" value="808080"/>
-
 			<property name="mod" value="light"/>
 			<property name="modT" value="M/LightBar"/>
 			<property name="modOnT" value="M/LightBar/Lights"/>
 			<property name="modMatEmissive" value="909090"/>
-
 			<property name="tailEmissive" value="c0c0c0"/-->
 		</property>
 
@@ -441,6 +432,7 @@
 		<property name="wheelPtlScale" value=".6"/>
 		<property name="hornSound" value="preppo_minibike_horn"/>
 		<property name="recipeName" value="vehiclePrepperMinibikePlaceable" />
+		<property name="honkEvent" value="honk_trader_doors" />
 
 		<property class="chassis">
 			<property name="class" value="Chassis"/>
