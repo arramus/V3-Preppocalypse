@@ -119,12 +119,14 @@
 	<!-- *** .22 Short Ammo -->
 	<insertBefore xpath="/lootcontainers/lootgroup[@name='group9mmSmall']">
 	<lootgroup name="group22ShortSmall">
-	<item name="ammo22ShortBulletBall" count="8,12" loot_stage_count_mod="0.01"/>		
+	<item name="ammo22ShortBulletBall" count="8,12" loot_stage_count_mod="0.01" loot_prob_template="ProbT0"/>
+	<item name="ammo22ShortBulletHP" count="8,12" loot_stage_count_mod="0.01" loot_prob_template="ProbT1"/>
+	<item name="ammo22ShortBulletAP" count="8,12" loot_stage_count_mod="0.01" loot_prob_template="ProbT2Cap"/>		
 	</lootgroup>
 	</insertBefore>
 	
 	<append xpath="/lootcontainers/lootgroup[@name='groupAmmoSmall']">
-	<item group="group22ShortSmall"/>
+	<item group="group22ShortSmall" tags="ammo9mm"/>
 	</append>
 
 	<!-- Adding .22 Short Ammo to Night Stand -->	
