@@ -19,7 +19,7 @@
 			<spawn group="wanderingHordeStageGS2"	num="45" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="03">
-			<spawn group="PrepperMixedBurntEntitiesGroupGS01"	num="15" maxAlive="30" duration="9"/>
+			<spawn group="PrepperMixedBurntEntitiesGroupGS1"	num="15" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="04">
 			<spawn group="FwanderingHordeStageGS1"	num="44" maxAlive="30" duration="9"/>
@@ -31,7 +31,7 @@
 			<spawn group="FwanderingHordeStageGS2"	num="42" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="07">
-			<spawn group="PrepperMixedBurntEntitiesGroupGS01"	num="15" maxAlive="30" duration="9"/>
+			<spawn group="PrepperMixedBurntEntitiesGroupGS1"	num="15" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="08">
 			<spawn group="wanderingHordeStageGS8"	num="40" maxAlive="30" duration="9"/>
@@ -40,13 +40,13 @@
 			<spawn group="wanderingHordeStageGS8"	num="41" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="10">
-			<spawn group="PrepperFlyerEntitiesGroupGS01"	num="10" maxAlive="30" duration="9"/>
+			<spawn group="PrepperFlyerEntitiesGroupGS1"	num="10" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="11">
 			<spawn group="wanderingHordeStageGS14"	num="41" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="12">
-			<spawn group="PrepperMixedEntitiesGroupGS01"	num="14" maxAlive="30" duration="9"/>
+			<spawn group="PrepperMixedEntitiesGroupGS1"	num="14" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="13">
 			<spawn group="FwanderingHordeStageGS7"	num="42" maxAlive="30" duration="9"/>
@@ -61,7 +61,7 @@
 			<spawn group="FwanderingHordeStageGS13"	num="44" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="17">
-			<spawn group="PrepperMixedSoldierEntitiesGroupGS01"	num="14" maxAlive="30" duration="9"/>
+			<spawn group="PrepperMixedSoldierEntitiesGroupGS1"	num="14" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="18">
 			<spawn group="wanderingHordeStageGS22"	num="42" maxAlive="30" duration="9"/>
@@ -91,13 +91,13 @@
 			<spawn group="wanderingHordeStageGS36"	num="42" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="27">
-			<spawn group="PrepperFlyerEntitiesGroupGS01"	num="9" maxAlive="30" duration="9"/>
+			<spawn group="PrepperFlyerEntitiesGroupGS1"	num="9" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="28">
 			<spawn group="PrepperMixedBurntEntitiesGroupGS100"	num="30" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="29">
-			<spawn group="PrepperMixedEntitiesGroupGS01"	num="20" maxAlive="30" duration="9"/>
+			<spawn group="PrepperMixedEntitiesGroupGS1"	num="20" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="30">
 			<spawn group="FwanderingHordeStageGS31"	num="45" maxAlive="30" duration="9"/>
@@ -118,7 +118,7 @@
 			<spawn group="wanderingHordeStageGS58"	num="44" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="36">
-			<spawn group="PrepperMixedSoldierEntitiesGroupGS01"	num="20" maxAlive="30" duration="9"/>
+			<spawn group="PrepperMixedSoldierEntitiesGroupGS1"	num="20" maxAlive="30" duration="9"/>
 		</gamestage>
 		<gamestage stage="37">
 			<spawn group="FwanderingHordeStageGS40"	num="45" maxAlive="30" duration="9"/>
@@ -190,7 +190,7 @@
 	<!-- Prepper Mixed Entities for GS -->
 	<spawner name="PrepperMixedEntities">
 		<gamestage stage="1">
-			<spawn group="PrepperMixedEntitiesGroupGS01" num="1" maxAlive="1" duration="1" />
+			<spawn group="PrepperMixedEntitiesGroupGS1" num="1" maxAlive="1" duration="1" />
 		</gamestage>
 		<gamestage stage="50">
 			<spawn group="PrepperMixedEntitiesGroupGS50" num="1" maxAlive="1" duration="1" />
@@ -212,7 +212,7 @@
 	<!-- Prepper Mixed Boss Entities for GS -->
 	<spawner name="PrepperMixedBossEntities">
 		<gamestage stage="1">
-			<spawn group="PrepperMixedBossEntitiesGroupGS01" num="1" maxAlive="1" duration="1" />
+			<spawn group="PrepperMixedBossEntitiesGroupGS1" num="1" maxAlive="1" duration="1" />
 		</gamestage>
 		<gamestage stage="50">
 			<spawn group="PrepperMixedBossEntitiesGroupGS50" num="1" maxAlive="1" duration="1" />
@@ -234,7 +234,7 @@
 	<!-- Prepper Flyer Entities for GS -->
 	<spawner name="PrepperFlyerEntities">
 		<gamestage stage="1">
-			<spawn group="PrepperFlyerEntitiesGroupGS01" num="1" maxAlive="1" duration="1" />
+			<spawn group="PrepperFlyerEntitiesGroupGS1" num="1" maxAlive="1" duration="1" />
 		</gamestage>
 		<gamestage stage="50">
 			<spawn group="PrepperFlyerEntitiesGroupGS50" num="1" maxAlive="1" duration="1" />
@@ -256,7 +256,7 @@
 	<!-- Prepper Mixed Soldier Entities for GS -->
 	<spawner name="PrepperMixedSoldierEntities">
 		<gamestage stage="1">
-			<spawn group="PrepperMixedSoldierEntitiesGroupGS01" num="1" maxAlive="1" duration="1" />
+			<spawn group="PrepperMixedSoldierEntitiesGroupGS1" num="1" maxAlive="1" duration="1" />
 		</gamestage>
 		<gamestage stage="50">
 			<spawn group="PrepperMixedSoldierEntitiesGroupGS50" num="1" maxAlive="1" duration="1" />
@@ -278,7 +278,7 @@
 	<!-- Prepper Mixed Animal Entities for GS -->
 	<spawner name="PrepperMixedAnimalEntities">
 		<gamestage stage="1">
-			<spawn group="PrepperMixedAnimalEntitiesGroupGS01" num="1" maxAlive="1" duration="1" />
+			<spawn group="PrepperMixedAnimalEntitiesGroupGS1" num="1" maxAlive="1" duration="1" />
 		</gamestage>
 		<gamestage stage="50">
 			<spawn group="PrepperMixedAnimalEntitiesGroupGS50" num="1" maxAlive="1" duration="1" />
@@ -300,7 +300,7 @@
 	<!-- Prepper Communications Tower Utility Workers for GS -->
 	<spawner name="PrepperCommTowerEntities">
 		<gamestage stage="1">
-			<spawn group="PrepperCommTowerEntitiesGroupGS01" num="1" maxAlive="1" duration="1" />
+			<spawn group="PrepperCommTowerEntitiesGroupGS1" num="1" maxAlive="1" duration="1" />
 		</gamestage>
 		<gamestage stage="50">
 			<spawn group="PrepperCommTowerEntitiesGroupGS50" num="1" maxAlive="1" duration="1" />
@@ -322,7 +322,7 @@
 	<!-- Prepper Mixed Dire Wolf Entities -->
 	<spawner name="PrepperMixedDireWolfEntities">
 		<gamestage stage="1">
-			<spawn group="PrepperMixedDireWolfEntitiesGroupGS01" num="1" maxAlive="1" duration="1" />
+			<spawn group="PrepperMixedDireWolfEntitiesGroupGS1" num="1" maxAlive="1" duration="1" />
 		</gamestage>
 		<gamestage stage="50">
 			<spawn group="PrepperMixedDireWolfEntitiesGroupGS50" num="1" maxAlive="1" duration="1" />
@@ -366,7 +366,7 @@
 	<!-- Prepper Mixed Burnt Entities for GS -->
 	<spawner name="PrepperMixedBurntEntities">
 		<gamestage stage="1">
-			<spawn group="PrepperMixedBurntEntitiesGroupGS01" num="1" maxAlive="1" duration="1" />
+			<spawn group="PrepperMixedBurntEntitiesGroupGS1" num="1" maxAlive="1" duration="1" />
 		</gamestage>
 		<gamestage stage="50">
 			<spawn group="PrepperMixedBurntEntitiesGroupGS50" num="1" maxAlive="1" duration="1" />

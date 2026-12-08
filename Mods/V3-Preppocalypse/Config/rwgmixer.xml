@@ -5,28 +5,28 @@
     <append xpath="/rwgmixer/world[@name='tiny']">	
 		<property class="preppotown">
 			<property name="count" value="1, 2, 2"/>
-			<property name="tiles" value="6, 7"/>
+			<property name="tiles" value="3, 4"/>
 		</property>
 	</append>	
 	<!-- SMALL -->
     <append xpath="/rwgmixer/world[@name='small']">
 		<property class="preppotown">
 			<property name="count" value="1, 2, 3"/>
-			<property name="tiles" value="6, 7"/>
+			<property name="tiles" value="3, 4"/>
 		</property>
 	</append>
 	<!-- MEDIUM -->
     <append xpath="/rwgmixer/world[@name='medium']">
 		<property class="preppotown">
 			<property name="count" value="1, 2, 3"/>
-			<property name="tiles" value="6, 7"/>
+			<property name="tiles" value="3, 4"/>
 		</property>
 	</append>
 	<!-- LARGE -->
     <append xpath="/rwgmixer/world[@name='large']">
 		<property class="preppotown">
 			<property name="count" value="1, 2, 3"/>
-			<property name="tiles" value="6, 7"/>
+			<property name="tiles" value="4, 5"/>
 		</property>
 	</append>
 

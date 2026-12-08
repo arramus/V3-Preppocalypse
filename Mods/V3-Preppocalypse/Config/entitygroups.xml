@@ -823,7 +823,7 @@
 	
 	<!-- Prepper Mixed Entities for GS -->
 	
-	<entitygroup name="PrepperMixedEntitiesGroupGS01">
+	<entitygroup name="PrepperMixedEntitiesGroupGS1">
 		<e n="animalZombieBunnyPREPPER" />
 		<e n="animalZombieSnakePREPPER" />
 		<e n="animalZombieChickenPREPPER" />
@@ -1294,7 +1294,7 @@
 	
 	<!-- Prepper Mixed Boss Entities for GS -->
 
-	<entitygroup name="PrepperMixedBossEntitiesGroupGS01">
+	<entitygroup name="PrepperMixedBossEntitiesGroupGS1">
 		<e n="zombieSpiderBomberClaretPREPPER" />
 		<e n="zombieSpiderGliderClaretPREPPER" />
 		<e n="zombieChainsawMoeClaretPREPPER" />
@@ -1435,7 +1435,7 @@
 	
 	<!-- Prepper Flyer Entities for GS -->
 	
-	<entitygroup name="PrepperFlyerEntitiesGroupGS01">
+	<entitygroup name="PrepperFlyerEntitiesGroupGS1">
 		<e n="animalZombieVultureRadiated" />
 		<e n="animalZombieLargePlasmaVulturePREPPER" />
 		<e n="zombieSpiderFeralBomberPREPPER" />
@@ -1498,7 +1498,7 @@
 	
 	<!-- Prepper Mixed Soldier Entities for GS -->
 	
-	<entitygroup name="PrepperMixedSoldierEntitiesGroupGS01">
+	<entitygroup name="PrepperMixedSoldierEntitiesGroupGS1">
 		<e n="zombieMiniSoldier" />
 		<e n="zombieMiniSoldierFeral" />
 		<e n="zombieMiniSoldierRadiated" />
@@ -1686,7 +1686,7 @@
 	
 	<!-- Prepper Mixed Animal Entities for GS -->
 	
-	<entitygroup name="PrepperMixedAnimalEntitiesGroupGS01">
+	<entitygroup name="PrepperMixedAnimalEntitiesGroupGS1">
 		<e n="animalZombieBunnyPREPPER" />
 		<e n="animalZombieBunnyBomberPREPPER" />
 		<e n="animalZombieSnakePREPPER" />		
@@ -1766,7 +1766,7 @@
 	
 	<!-- Prepper Communications Tower Utility Workers for GS -->
 	
-	<entitygroup name="PrepperCommTowerEntitiesGroupGS01">
+	<entitygroup name="PrepperCommTowerEntitiesGroupGS1">
 		<e n="zombieUtilityWorker" p="0.75" />
 		<e n="zombieUtilityWorker" p="0.75" />		
 		<e n="zombieUtilityWorkerRadiated" p="0.75" />
@@ -1820,7 +1820,7 @@
 	
 	<!-- Prepper Mixed Dire Wolf Entities -->
 	
-	<entitygroup name="PrepperMixedDireWolfEntitiesGroupGS01">
+	<entitygroup name="PrepperMixedDireWolfEntitiesGroupGS1">
 		<e n="animalMiniDireWolf" />
 		<e n="animalDireWolf" />		
 		<e n="animalDireFireWolf" p="0.25" />
@@ -1935,7 +1935,7 @@
 	
 	<!-- Prepper Burnt Entities for GS -->
 	
-	<entitygroup name="PrepperMixedBurntEntitiesGroupGS01">
+	<entitygroup name="PrepperMixedBurntEntitiesGroupGS1">
 		<e n="zombieBurntStoneSpear" />		
 		<e n="zombieMiniBurntStoneSpear" />
 		<e n="zombieBurntFeralIronSpear" />
