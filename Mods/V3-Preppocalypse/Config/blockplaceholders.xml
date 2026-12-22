@@ -26,4 +26,14 @@
 		</placeholder>
 	</append>
 
+	<append xpath="/blockplaceholders/placeholder[@name='carsRandomHelper']">
+		<block name="cntArmyTruckClosed" prob=".5"/>
+		<block name="cntFarmTruckClosed" prob=".5"/>
+	</append>
+	
+	<append xpath="/blockplaceholders/placeholder[@name='carWrecksRandomHelper']">
+		<block name="cntArmyTruckOpen" prob=".075"/>
+		<block name="cntFarmTruckOpen" prob=".05"/>
+	</append>
+
 </Preppocalypse>

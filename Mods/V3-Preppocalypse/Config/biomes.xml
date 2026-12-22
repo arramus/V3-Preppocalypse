@@ -8,6 +8,10 @@
 	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/weather[@name='hot']/CloudThickness/@range">50,100</set>
 	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/weather[@name='hot']/Fog/@range">3,6</set>
 
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+	<!-- **** Pine Forest: Main Biome -->
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+
 	<!-- *** Pine Forest: Sub Biome: Clustered Flowers and Boulders -->
 	<append xpath="/worldgeneration/biomes/biome[@name='pine_forest']/subbiome[@noise='.0095, 0, .21']/decorations">
 			<decoration type="prefab" name="deco_forestsmallcamp_01" onslopes="false" prob=".0008" rotatemax="3"/>
@@ -34,11 +38,19 @@
 			<decoration type="prefab" name="deco_preppocomm_01" onslopes="false" prob=".0004" rotatemax="3"/>
 			<decoration type="prefab" name="deco_preppocomm_02" onslopes="false" prob=".0004" rotatemax="3"/>
 	</append>
-	
+
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+	<!-- **** Burnt Forest: Main Biome -->
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+
 	<!-- *** Burnt Forest: Sub Biome: Mushrooms, Thick Grass, and Shrubs -->
 	<append xpath="/worldgeneration/biomes/biome[@name='burnt_forest']/subbiome[@noise='.033, 0, .3']/decorations">
 			<decoration type="block" blockname="plantedCoffee3Harvest" prob=".003" rotatemax="7"/>
 	</append>
+
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+	<!-- **** Desert: Main Biome -->
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
 
 	<!-- *** Desert: Sub Biome: Ring of Smaller Clustered Cactus and Desert Shrub -->
 	<append xpath="/worldgeneration/biomes/biome[@name='desert']/subbiome[@noise='.02, 0, .45']/decorations">
@@ -60,6 +72,8 @@
 			<decoration type="block" blockname="plantedGraceCorn3Harvest" prob="0.0005" rotatemax="7"/>
 			<decoration type="block" blockname="treeStump" prob=".0002" rotatemax="7"/>
 	</append>
+	<!-- *** Desert: Sub Biome: Clustered Cactus and Desert Shrub -->
+	<set xpath="/worldgeneration/biomes/biome[@name='desert']/subbiome[@noise='.03, 0, .3']/decorations/decoration[@blockname='carsRandomHelper']/@prob">.01</set>
 	<!-- *** Desert: Sub Biome: Oil Shale -->
 	<append xpath="/worldgeneration/biomes/biome[@name='desert']/subbiome[@noise='.04, 0, .3']/decorations">
 			<decoration type="prefab" name="deco_preppocomm_01" onslopes="false" prob=".00015" rotatemax="3"/>
@@ -72,7 +86,11 @@
 			<decoration type="prefab" name="deco_preppocomm_02" onslopes="false" prob=".00025" rotatemax="3"/>	
 			<decoration type="block" blockname="treeStump" prob=".0001" rotatemax="7"/>		
 	</append>
-	
+
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+	<!-- **** Snow: Main Biome -->
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+
 	<!-- Decorations Main: Snow -->	
 	<append xpath="/worldgeneration/biomes/biome[@name='snow']/decorations">
 			<decoration type="prefab" name="deco_snowprepper8x8_01" onslopes="false" prob=".002" rotatemax="3"/>
@@ -82,26 +100,32 @@
 			<decoration type="prefab" name="deco_preppocomm_02" onslopes="false" prob=".002" rotatemax="3"/>
 	</append>
 
-	<!-- Thickening the Wasteland tree density -->
-	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome/decorations/decoration[@blockname='treeBurntMaple03']/@prob">.005</set>	
-	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome/decorations/decoration[@blockname='treeBurntMaple04']/@prob">.0015</set>
-	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome/decorations/decoration[@blockname='carWrecksRandomHelper']/@prob">.001</set>
-	
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+	<!-- **** Wasteland: Main Biome -->
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+
 	<!-- *** Wasteland: Sub Biome: Coal -->
 	<append xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome[@noise='.03, 0, .21']/decorations">
 			<decoration type="prefab" name="deco_preppo_rubble_stone_01" prob=".0075"/>
 			<decoration type="prefab" name="deco_preppo_rubble_stone_02" prob=".0075"/>
 			<decoration type="prefab" name="deco_preppo_rubble_stone_03" prob=".0075"/>
 	</append>
-
 	<!-- *** Wasteland: Sub Biome: Potassium Nitrate -->
 	<append xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome[@noise='.031, 0, .22']/decorations">
 			<decoration type="prefab" name="deco_preppo_rubble_stone_01" prob=".0075"/>
 			<decoration type="prefab" name="deco_preppo_rubble_stone_02" prob=".0075"/>
 			<decoration type="prefab" name="deco_preppo_rubble_stone_03" prob=".0075"/>
 	</append>
-	
-	<!-- Wasteland: Decorations Main -->	
+	<!-- *** Wasteland: Sub Biome: Iron -->
+	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome[@noise='.032, 0, .23']/decorations/decoration[@blockname='carsRandomHelper']/@prob">.006</set>
+	<!-- *** Wasteland: Sub Biome: Radiated Mushrooms -->
+	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome[@noise='.033, 0, .3']/decorations/decoration[@blockname='carsRandomHelper']/@prob">.006</set>
+	<!-- Wasteland: Decorations Main -->
+	<!-- Increasing car wreck density -->
+	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome/decorations/decoration[@blockname='carWrecksRandomHelper']/@prob">.001</set>
+	<!-- Thickening the Wasteland tree density -->
+	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome/decorations/decoration[@blockname='treeBurntMaple03']/@prob">.005</set>	
+	<set xpath="/worldgeneration/biomes/biome[@name='wasteland']/subbiome/decorations/decoration[@blockname='treeBurntMaple04']/@prob">.0015</set>
 	<append xpath="/worldgeneration/biomes/biome[@name='wasteland']/decorations">
 			<decoration type="block" blockname="emberPileDeco1" onslopes="false" prob=".0005" rotatemax="7"/>
 			<decoration type="block" blockname="emberPileDeco2" onslopes="false" prob=".0005" rotatemax="7"/>			
@@ -111,8 +135,11 @@
 			<decoration type="prefab" name="deco_preppo_rubble_stone_02" prob=".0065"/>
 			<decoration type="prefab" name="deco_preppo_rubble_stone_03" prob=".0065"/>
 	</append>
-
+	
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
 	<!-- ***** Street Parameters -->
+	<!-- xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -->
+
 	<append xpath="/worldgeneration/pois/poi[@name='City Asphalt']">
 		<blockontop blockname="plantedCottonHarvestRandomHelper" prob="0.0025"/>
 		<blockontop blockname="plantedtreeGrassSeedRandomHelper" prob="0.0035"/>
