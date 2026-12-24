@@ -105,7 +105,7 @@ bookPrepperPlanner4APAmmo,items,perk  book,,,,Prepper Planner Vol 4,,"Prepper Pl
 bookPrepperPlanner5FuelEfficient,items,perk  book,,,,Prepper Planner Vol 5,,"Prepper Planner, Bd. 5",,,,,,,,,,,
 bookPrepperPlanner6RadShroom,items,perk  book,,,,Prepper Planner Vol 6,,"Prepper Planner, Bd. 6",,,,,,,,,,,
 bookPrepperPlanner7QuickFingers,items,perk  book,,,,Prepper Planner Vol 7,,"Prepper Planner, Bd. 7",,,,,,,,,,,
-perkPrepperPlanner0Desc,progression,perk  book,,,,A Prepper's guide to additional skills in the Preppocalypse.,,Ein Leitfaden für Prepper zu zusätzlichen Fähigkeiten in der Vorbereitung auf die Preppocalypse.,,,,,,,,,,,
+perkPrepperPlanner0Desc,progression,perk  book,,,,"A Prepper's guide to additional skills in the Preppocalypse. Increase the chance to find Prepper Planner books with Prepper Stash Hunter.",,"Ein Leitfaden für Prepper zu zusätzlichen Fähigkeiten in der Vorbereitung auf die Preppocalypse. Erhöhe mit „Prepper Schatzsucher“ die Chance, „Prepper Planner“-Bücher zu finden.",,,,,,,,,,,
 perkPrepperPlanner0Name,progression,perk  book,,,,Prepper Planner,,Prepper Planner,,,,,,,,,,,
 perkPrepperPlanner1NailgunDesc,progression,perk  book,,,,Craft flaming steel nails and exploding steel nails.,,Stelle brennende und explodierende Stahlnägel her.,,,,,,,,,,,
 perkPrepperPlanner1NailgunLongDesc,progression,perk  book,,,,Nailgun Ammo: You can craft flaming steel nails and exploding steel nails.,,"Nagelpistolenmunition: Du kannst brennende Stahlnägel und explodierende Stahlnägel herstellen.",,,,,,,,,,,

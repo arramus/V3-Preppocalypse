@@ -9994,7 +9994,7 @@
 	<property name="CustomIcon" value="bookPrepperPlanner1Nailgun"/>
 	<property name="DescriptionKey" value="perkPrepperPlanner1NailgunLongDesc"/>
 	<property name="Unlocks" value="perkPrepperPlanner1Nailgun"/>
-	<property name="Tags" value="prepperPlannerProb"/>
+	<property name="Tags" value="books,prepperPlannerProb"/>
 	<property name="Group" value="Books,BooksOnly,TCReading"/>
 	<effect_group tiered="false">
 		<requirement name="ProgressionLevel" progression_name="perkPrepperPlanner1Nailgun" operation="Equals" value="0"/>

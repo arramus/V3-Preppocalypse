@@ -216,7 +216,7 @@
 		<ingredient name="resourceClayLump" count="6000"/>
 	</recipe>
 	
-	<recipe name="ammoGasCan" count="1" craft_time="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="ammoGasCan" count="1" craft_time="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotChem">
 		<ingredient name="resourceOilShale" count="1"/>
 	</recipe>
 
@@ -292,12 +292,12 @@
 		<ingredient name="treePlantedOak1m" count="4"/>
 	</recipe>
 
-    <recipe name="foodAcornBiscuits" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+    <recipe name="foodAcornBiscuits" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	    <ingredient name="foodAcornFlour" count="1"/>
 	    <ingredient name="foodEgg" count="1"/>
     </recipe>
 	
-    <recipe name="foodBaconAndEggsAndAcornBiscuits" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+    <recipe name="foodBaconAndEggsAndAcornBiscuits" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 	    <ingredient name="foodAcornBiscuits" count="1"/>
 		<ingredient name="foodRawMeat" count="5"/>
 		<ingredient name="foodEgg" count="2"/>
@@ -306,7 +306,7 @@
 		</effect_group>
     </recipe>
 	
-    <recipe name="foodGritsAndBits" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+    <recipe name="foodGritsAndBits" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 	    <ingredient name="foodAcornBiscuits" count="1"/>
 		<ingredient name="foodRawMeat" count="5"/>
 		<ingredient name="foodEgg" count="1"/>
@@ -317,13 +317,13 @@
 		</effect_group>
     </recipe>
 	
-    <recipe name="foodPineConeJam" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+    <recipe name="foodPineConeJam" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	    <ingredient name="treePlantedMountainPine1m" count="4"/>
 	    <ingredient name="foodHoney" count="1"/>
 	    <ingredient name="drinkJarBoiledWater" count="1"/>		
     </recipe>
 	
-    <recipe name="foodPineConeJamGriddleCakes" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+    <recipe name="foodPineConeJamGriddleCakes" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 	    <ingredient name="foodPineConeJam" count="1"/>
 	    <ingredient name="foodAcornFlour" count="2"/>
 	    <ingredient name="foodEgg" count="2"/>		
@@ -338,7 +338,7 @@
 		<ingredient name="foodCanMiso" count="1"/>
 	</recipe>
 	
-	<recipe name="foodPrepperPot" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodPrepperPot" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="foodCanChicken" count="1"/> <!-- Food 15 / Health 7 -->
 		<ingredient name="foodCanCatfood" count="1"/> <!-- Food 10 / Health 5 -->
 		<ingredient name="foodCanMiso" count="1"/> <!-- Food 10 / Health 5 / Water 10 -->
@@ -365,7 +365,7 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodJerkyAndEggs" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodJerkyAndEggs" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodPrepperJerky" count="1"/>
 		<ingredient name="foodEgg" count="2"/>
 	</recipe>
@@ -374,7 +374,7 @@
 		<ingredient name="foodCropBlueberries" count="10"/>
 	</recipe>
 	
-	<recipe name="foodBoneBrothSpruceStew" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodBoneBrothSpruceStew" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="foodRottingFlesh" count="10"/>
 	    <ingredient name="treePlantedWinterPine1m" count="1"/>
 	    <ingredient name="foodAcornBiscuits" count="1"/>		
@@ -382,13 +382,13 @@
 	    <ingredient name="foodCropMushrooms" count="1"/>
 	</recipe>
 	
-	<recipe name="foodBoneBrothStew" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodBoneBrothStew" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="foodRottingFlesh" count="10"/>
 	    <ingredient name="foodAcornBiscuits" count="1"/>		
 		<ingredient name="drinkJarBoneBroth" count="1"/>
 	</recipe>
 	
-	<recipe name="foodSuperMeatStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodSuperMeatStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodRawMeat" count="5"/>
 		<ingredient name="foodCropPotato" count="2"/>
 		<ingredient name="foodCropGraceCorn" count="2"/>
@@ -399,7 +399,7 @@
 		</effect_group>
 	</recipe>
 	
-    <recipe name="foodGnocchiChili" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+    <recipe name="foodGnocchiChili" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 		<ingredient name="foodCropPotato" count="3"/>
 		<ingredient name="foodWheatFlour" count="1"/>
 		<ingredient name="foodCanStock" count="1"/>
@@ -410,7 +410,7 @@
 	</effect_group>
     </recipe>
 	
-	<recipe name="foodPrepperPastry" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodPrepperPastry" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="foodWheatFlour" count="1"/>
 		<ingredient name="resourceAnimalFat" count="1"/>
 		<ingredient name="foodRawMeat" count="5"/>
@@ -421,7 +421,7 @@
 		</effect_group>		
 	</recipe>
 	
-	<recipe name="foodPrepperPotPie" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodPrepperPotPie" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 		<ingredient name="foodWheatFlour" count="1"/>		
 		<ingredient name="foodRawMeat" count="5"/>
 		<ingredient name="foodCropMushrooms" count="2"/>
@@ -432,7 +432,7 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodPrepperCannedStew" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodPrepperCannedStew" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="foodRawMeat" count="5"/>
 		<ingredient name="foodCropPotato" count="1"/>
 		<ingredient name="foodCropPumpkin" count="1"/>
@@ -443,13 +443,13 @@
 		</effect_group>		
 	</recipe>
 	
-	<recipe name="foodSuperHoneyPopcorn" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodSuperHoneyPopcorn" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 		<ingredient name="foodCropGraceCorn" count="2"/>
 		<ingredient name="foodHoneyComb" count="1"/>
 		<ingredient name="resourceAnimalFat" count="1"/>
 	</recipe>
 	
-	<recipe name="foodSuperCornSupper" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodSuperCornSupper" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 		<ingredient name="foodSuperMeatStew" count="1"/>
 		<ingredient name="foodSuperHoneyPopcorn" count="1"/>
 		<ingredient name="foodChickSticks" count="1"/>
@@ -461,7 +461,7 @@
 		<ingredient name="resourceClayLump" count="2"/>
 	</recipe>
 	
-	<recipe name="foodSuperCornFluffyOmelette" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodSuperCornFluffyOmelette" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 		<ingredient name="foodEgg" count="8"/>
 		<ingredient name="foodCropMushroomsRadiated" count="4"/>
 		<ingredient name="foodCropGraceCorn" count="2"/>
@@ -472,7 +472,7 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodSpicyWildRiceMeatballs" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodSpicyWildRiceMeatballs" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 		<ingredient name="foodCropPotato" count="3"/>
 		<ingredient name="foodWildRice" count="30"/>
 		<ingredient name="foodCropMushrooms" count="3"/>
@@ -483,7 +483,7 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodRadPastryBake" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodRadPastryBake" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 		<ingredient name="foodWheatFlour" count="1"/>
 		<ingredient name="foodWildRice" count="30"/>
 		<ingredient name="foodCropMushroomsRadiated" count="8"/>
@@ -494,7 +494,7 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodRadChiliPotato" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodRadChiliPotato" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 		<ingredient name="foodCropPotato" count="2"/>
 		<ingredient name="foodCanChili" count="2"/>
 		<ingredient name="foodCropMushroomsRadiated" count="8"/>
@@ -512,7 +512,7 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodYuccaFruitPie" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodYuccaFruitPie" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodCropYuccaFruit" count="5"/>
 		<ingredient name="foodEgg" count="1"/>
 		<ingredient name="foodCornMeal" count="1"/>
@@ -534,7 +534,7 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodCactusOmelette" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodCactusOmelette" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodCropCactusPaddles" count="5"/>
 		<ingredient name="foodEgg" count="2"/>
 		<ingredient name="foodCropPotato" count="2"/>		
@@ -543,7 +543,7 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodSaguaroFruitPie" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodSaguaroFruitPie" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodCropSaguaroFruit" count="5"/>
 		<ingredient name="foodEgg" count="1"/>
 		<ingredient name="foodCornMeal" count="1"/>
@@ -554,13 +554,13 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodFruitPieTrio" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodFruitPieTrio" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodBlueberryPie" count="1"/>
 		<ingredient name="foodSaguaroFruitPie" count="1"/>
 		<ingredient name="foodYuccaFruitPie" count="1"/>
 	</recipe>
 	
-	<recipe name="foodCactusStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodCactusStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodCropYuccaFruit" count="5"/>
 		<ingredient name="foodCropCactusPaddles" count="5"/>
 		<ingredient name="foodCropCorn" count="2"/>
@@ -571,13 +571,13 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="drinkCactusFruitJuice" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="drinkCactusFruitJuice" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodCropSaguaroFruit" count="5"/>
 		<ingredient name="foodCropCactusFruit" count="5"/>
 		<ingredient name="drinkJarBoiledWater" count="1"/>
 	</recipe>	
 	
-	<recipe name="drinkYuccaCactusAloeJuiceCooler" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="drinkYuccaCactusAloeJuiceCooler" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodCropYuccaFruit" count="5"/>
 		<ingredient name="foodCropCactusPaddles" count="5"/>
 		<ingredient name="resourceCropAloeLeaf" count="5"/>
@@ -588,7 +588,7 @@
 		</effect_group>
 	</recipe>
 	
-	<recipe name="drinkJarBoneBroth" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="drinkJarBoneBroth" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="resourceBone" count="4"/>
 		<ingredient name="drinkJarBoiledWater" count="1"/>
 	</recipe>
@@ -623,7 +623,7 @@
 		<ingredient name="drinkJarBoiledWater" count="1"/>		
 	</recipe>
 	
-	<recipe name="foodCanStock" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodCanStock" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="drinkJarBoneBroth" count="1"/>
 		<ingredient name="foodCropPotato" count="2"/>
 		<ingredient name="foodCropPumpkin" count="1"/>
@@ -644,7 +644,7 @@
 	<ingredient name="resourceWood" count="50"/>
 	</recipe>	
 	
-	<recipe name="foodEggQuiche" count="1" craft_time="90" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodEggQuiche" count="1" craft_time="90" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="foodEgg" count="3"/>
 	<ingredient name="foodWheatFlour" count="1"/>
 	<ingredient name="foodRawMeat" count="1"/>
@@ -652,14 +652,14 @@
 	<ingredient name="foodCropMushrooms" count="1"/>		
 	</recipe>
 	
-	<recipe name="foodEggSandwich" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodEggSandwich" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="foodEggBoiled" count="2"/>
 	<ingredient name="foodWheatFlour" count="1"/>
 	<ingredient name="resourceAnimalFat" count="1"/>
 	<ingredient name="drinkJarBoiledWater" count="1"/>	
 	</recipe>
 	
-	<recipe name="foodChickenStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodChickenStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 	<ingredient name="foodCanChicken" count="1"/>
 	<ingredient name="foodCropPotato" count="2"/>
 	<ingredient name="foodCropCorn" count="2"/>
@@ -667,13 +667,13 @@
 	<ingredient name="foodCropPumpkin" count="1"/>
 	</recipe>
 	
-	<recipe name="foodRoastChicken" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodRoastChicken" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 	<ingredient name="GrownChicken" count="1"/>
 	<ingredient name="foodCropPotato" count="2"/>
 	<ingredient name="resourceAnimalFat" count="1"/>
 	</recipe>
 	
-	<recipe name="foodMushroomRice" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodMushroomRice" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 	<ingredient name="foodCanChicken" count="1"/>
 	<ingredient name="foodWildRice" count="20"/>
 	<ingredient name="foodCropPotato" count="1"/>
@@ -681,7 +681,7 @@
 	<ingredient name="foodCornMeal" count="4"/>
 	</recipe>
 	
-	<recipe name="foodCanChicken" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodCanChicken" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="GrownChicken" count="1"/>
 	<ingredient name="drinkJarBoiledWater" count="1"/>
 	<ingredient name="resourceScrapIron" count="5"/>
@@ -716,14 +716,14 @@
 	<ingredient name="resourceGlue" count="1"/>
 	</recipe>
 
-	<recipe name="foodHoneyBread" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodHoneyBread" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="foodHoneyComb" count="5"/>
 	<ingredient name="foodCornMeal" count="2"/>
 	<ingredient name="drinkJarBoiledWater" count="1"/>
 	<ingredient name="foodEgg" count="1"/>
 	</recipe>
 
-	<recipe name="foodHoneyPumpkinPie" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodHoneyPumpkinPie" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 	<ingredient name="foodHoneyComb" count="5"/>
 	<ingredient name="foodWheatFlour" count="1"/>
 	<ingredient name="foodCropPumpkin" count="2"/>
@@ -731,7 +731,7 @@
 	<ingredient name="foodCornMeal" count="1"/>
 	</recipe>
 	
-	<recipe name="foodBlueberryBreadPudding" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodBlueberryBreadPudding" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 	<ingredient name="foodHoneyComb" count="5"/>
 	<ingredient name="foodCropBlueberries" count="5"/>
 	<ingredient name="foodEgg" count="2"/>
@@ -739,14 +739,14 @@
 	<ingredient name="foodShamSandwich" count="1"/>
 	</recipe>
 	
-	<recipe name="foodHoneyGlazedDonuts" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodHoneyGlazedDonuts" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="foodHoneyComb" count="5"/>
 	<ingredient name="foodWheatFlour" count="1"/>
 	<ingredient name="foodEgg" count="1"/>
 	<ingredient name="resourceAnimalFat" count="1"/>	
 	</recipe>
 
-	<recipe name="drinkHoneyBeer" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="drinkHoneyBeer" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="drinkJarBeer" count="1"/>
 	<ingredient name="foodHoneyComb" count="5"/>
 	</recipe>
@@ -787,7 +787,7 @@
 		<ingredient name="foodCropCorn" count="1"/>
 	</recipe>
 	
-	<recipe name="foodFriedCatfish" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodFriedCatfish" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="resourceCatfish" count="1"/>
 		<ingredient name="foodCropPotato" count="2"/>
 		<ingredient name="resourceAnimalFat" count="1"/>
@@ -795,7 +795,7 @@
 		<ingredient name="foodEgg" count="1"/>	
 	</recipe>
 	
-	<recipe name="foodCatfishNuggetsOnRice" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodCatfishNuggetsOnRice" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="resourceCatfish" count="1"/>
 	    <ingredient name="foodAcornFlour" count="1"/>
 		<ingredient name="resourceAnimalFat" count="1"/>
@@ -803,7 +803,7 @@
 		<ingredient name="foodEgg" count="1"/>	
 	</recipe>
 	
-	<recipe name="foodCrawfishBoil" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodCrawfishBoil" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="resourceCrawfish" count="30"/>
 		<ingredient name="foodCropPotato" count="2"/>
 		<ingredient name="foodCropCorn" count="2"/>
@@ -811,7 +811,7 @@
 	    <ingredient name="foodCanStock" count="2"/>
 	</recipe>
 	
-	<recipe name="foodCrawfishWildRice" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodCrawfishWildRice" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="resourceCrawfish" count="20"/>
 		<ingredient name="foodWildRice" count="30"/>
 		<ingredient name="foodEggBoiled" count="1"/>
@@ -819,7 +819,7 @@
 	    <ingredient name="foodCanStock" count="1"/>
 	</recipe>
 	
-	<recipe name="foodFishPie" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodFishPie" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="resourceCrawfish" count="30"/>
 		<ingredient name="resourceCatfish" count="1"/>
 		<ingredient name="foodCropPotato" count="5"/>
@@ -827,7 +827,7 @@
 	    <ingredient name="foodCanStock" count="2"/>
 	</recipe>
 	
-	<recipe name="foodFishPieMashPeas" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodFishPieMashPeas" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="resourceCatfish" count="1"/>
 		<ingredient name="foodCropPotato" count="5"/>
 		<ingredient name="foodWheatFlour" count="1"/>
